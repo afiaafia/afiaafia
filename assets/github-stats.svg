@@ -215,7 +215,7 @@
     font-size="25"
     font-weight="700"
   >
-    132
+    131
   </text>
 
   <text
@@ -236,7 +236,7 @@
     font-size="25"
     font-weight="700"
   >
-    50 • 0
+    51 • 0
   </text>
 
   <!-- Language section -->
@@ -454,7 +454,7 @@
           font-size="15"
           font-weight="600"
         >
-          wedplan-server
+          bazar-dor
         </text>
 
         <text
@@ -464,7 +464,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          WedPlan – A full-stack wedding planning p…
+          A modern Bangladeshi product price discov…
         </text>
 
         <text
@@ -474,7 +474,7 @@
           font-family="Arial, sans-serif"
           font-size="11"
         >
-          ★ 0    ⑂ 0
+          ★ 3    ⑂ 0
         </text>
       
         <text
@@ -485,7 +485,7 @@
           font-size="15"
           font-weight="600"
         >
-          wedplan-client
+          wedplan-server
         </text>
 
         <text
@@ -516,7 +516,7 @@
           font-size="15"
           font-weight="600"
         >
-          hireloop
+          wedplan-client
         </text>
 
         <text
@@ -526,7 +526,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          A full-stack job portal connecting job se…
+          WedPlan – A full-stack wedding planning p…
         </text>
 
         <text
@@ -536,7 +536,7 @@
           font-family="Arial, sans-serif"
           font-size="11"
         >
-          ★ 1    ⑂ 0
+          ★ 0    ⑂ 0
         </text>
       
 
