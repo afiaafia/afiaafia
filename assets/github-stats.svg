@@ -100,7 +100,7 @@
     font-size="30"
     font-weight="700"
   >
-    855
+    864
   </text>
 
   <text
@@ -194,7 +194,7 @@
     font-size="25"
     font-weight="700"
   >
-    27
+    28
   </text>
 
   <text
@@ -215,7 +215,7 @@
     font-size="25"
     font-weight="700"
   >
-    132
+    133
   </text>
 
   <text
@@ -454,7 +454,7 @@
           font-size="15"
           font-weight="600"
         >
-          bazar-dor
+          daily-dev-practice
         </text>
 
         <text
@@ -464,7 +464,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          A modern Bangladeshi product price discov…
+          Daily hands-on practice in full-stack dev…
         </text>
 
         <text
@@ -474,7 +474,7 @@
           font-family="Arial, sans-serif"
           font-size="11"
         >
-          ★ 3    ⑂ 0
+          ★ 0    ⑂ 0
         </text>
       
         <text
@@ -485,7 +485,7 @@
           font-size="15"
           font-weight="600"
         >
-          wedplan-server
+          bazar-dor
         </text>
 
         <text
@@ -495,7 +495,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          WedPlan – A full-stack wedding planning p…
+          A modern Bangladeshi product price discov…
         </text>
 
         <text
@@ -505,7 +505,7 @@
           font-family="Arial, sans-serif"
           font-size="11"
         >
-          ★ 0    ⑂ 0
+          ★ 3    ⑂ 0
         </text>
       
         <text
@@ -516,7 +516,7 @@
           font-size="15"
           font-weight="600"
         >
-          wedplan-client
+          wedplan-server
         </text>
 
         <text
