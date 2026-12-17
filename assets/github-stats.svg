@@ -100,7 +100,7 @@
     font-size="30"
     font-weight="700"
   >
-    869
+    873
   </text>
 
   <text
@@ -121,7 +121,7 @@
     font-size="30"
     font-weight="700"
   >
-    0 days
+    4 days
   </text>
 
   <text
@@ -194,7 +194,7 @@
     font-size="25"
     font-weight="700"
   >
-    30
+    32
   </text>
 
   <text
@@ -454,7 +454,7 @@
           font-size="15"
           font-weight="600"
         >
-          railway-ticket-booking-server
+          caresync-server
         </text>
 
         <text
@@ -464,7 +464,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          A RESTful backend for a Railway Ticket Bo…
+          CareSync - Next-Gen Telehealth &amp; Speciali…
         </text>
 
         <text
@@ -474,7 +474,7 @@
           font-family="Arial, sans-serif"
           font-size="11"
         >
-          ★ 1    ⑂ 0
+          ★ 0    ⑂ 0
         </text>
       
         <text
@@ -485,7 +485,7 @@
           font-size="15"
           font-weight="600"
         >
-          railway-ticket-booking-client
+          caresync-client
         </text>
 
         <text
@@ -495,7 +495,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          A modern Railway Ticket Booking Applicati…
+          CareSync - Next-Gen Telehealth &amp; Speciali…
         </text>
 
         <text
@@ -516,7 +516,7 @@
           font-size="15"
           font-weight="600"
         >
-          daily-dev-practice
+          railway-ticket-booking-server
         </text>
 
         <text
@@ -526,7 +526,7 @@
           font-family="Arial, sans-serif"
           font-size="12"
         >
-          Daily hands-on practice in full-stack dev…
+          A RESTful backend for a Railway Ticket Bo…
         </text>
 
         <text
@@ -536,7 +536,7 @@
           font-family="Arial, sans-serif"
           font-size="11"
         >
-          ★ 0    ⑂ 0
+          ★ 1    ⑂ 0
         </text>
       
 
