@@ -100,7 +100,7 @@
     font-size="30"
     font-weight="700"
   >
-    1010
+    1016
   </text>
 
   <text
@@ -121,7 +121,7 @@
     font-size="30"
     font-weight="700"
   >
-    0 days
+    3 days
   </text>
 
   <text
@@ -292,7 +292,7 @@
     <rect
       x="180"
       y="412"
-      width="284.40000000000003"
+      width="288"
       height="10"
       rx="5"
       fill="#3178C6"
@@ -304,7 +304,7 @@
       font-family="Arial, sans-serif"
       font-size="13"
     >
-      79%
+      80%
     </text>
   
     <text
