@@ -58,26 +58,11 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ---
 
 ---
-## 📊 GitHub Activity
+## 🏆 GitHub Trophies
 
 <p align="center">
-  <img
-    src="./assets/github-stats.gif"
-    alt="GitHub Development Activity"
-    width="100%"
-  />
+  <img src="https://github-profile-trophy.vercel.app/?username=afiaafia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" alt="GitHub Trophies" />
 </p>
-
----
-
-## GitHub Streaks:
-![GitHub Streak](https://streak-stats.demolab.com/?user=afiaafia&theme=tokyonight)
-
----
-
-## GitHub Contributions:
-
-![Snake Grid](https://github.com/afiaafia/afiaafia/blob/output/github-contribution-grid-snake.svg)
 
 ---
 
