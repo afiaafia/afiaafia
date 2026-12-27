@@ -64,7 +64,11 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=afiaafia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-trophies.vercel.app/?username=afiaafia&theme=flat&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=afiaafia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-trophies.vercel.app/?username=afiaafia&theme=flat&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" />
   <img alt="GitHub Trophies" src="https://github-trophies.vercel.app/?username=afiaafia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1&column=6" />
+</picture>
 </picture>
 </p>
 
@@ -76,7 +80,11 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afiaafia/afiaafia/output/galaga-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/afiaafia/afiaafia/output/galaga-contribution-graph.svg" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/afiaafia/afiaafia/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/afiaafia/afiaafia/output/galaga-contribution-graph.svg" />
   <img alt="Galaga Contribution Grid" src="https://raw.githubusercontent.com/afiaafia/afiaafia/output/galaga-contribution-graph-dark.svg" />
+</picture>
 </picture>
 </p>
 
