@@ -113,22 +113,12 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 ## 🔗 Connect with me
 
-<div>
-  <p align="left">
-    <a href="https://github.com/afiaafia" target="_blank">
-      <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="30" width="40" />
-    </a>
-    <a href="https://linkedin.com/in/afia-afia" target="_blank">
-      <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" />
-    </a>
-    <a href="https://www.facebook.com/itsafia220" target="_blank">
-      <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" />
-    </a>
-    <a href="https://discord.com/users/1519667284350730344" target="_blank">
-      <img src="https://skillicons.dev/icons?i=discord" alt="Discord" height="30" width="40" />
-    </a>
-  </p>
-</div>
+<p align="center">
+  <a href="https://github.com/afiaafia" target="_blank"><img src="https://img.shields.io/badge/GitHub-1f242c?style=for-the-badge&logo=github&logoColor=D4A373" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/afia-afia" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-1f242c?style=for-the-badge&logo=linkedin&logoColor=D4A373" alt="LinkedIn" /></a>
+  <a href="https://www.facebook.com/itsafia220" target="_blank"><img src="https://img.shields.io/badge/Facebook-1f242c?style=for-the-badge&logo=facebook&logoColor=D4A373" alt="Facebook" /></a>
+  <a href="https://discord.com/users/1519667284350730344" target="_blank"><img src="https://img.shields.io/badge/Discord-1f242c?style=for-the-badge&logo=discord&logoColor=D4A373" alt="Discord" /></a>
+</p>
 
 ---
 
