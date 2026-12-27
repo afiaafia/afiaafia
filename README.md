@@ -73,6 +73,14 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ---
 
 ---
+## ⏱️ Weekly Coding Activity
+
+<p align="center">
+  <img src="https://wakatime.com/share/@696fbaf9-f13d-4508-936e-3e54cb5924e2/20273859-5375-4f0f-8b3d-66650d79bd6e.svg" alt="WakaTime Languages" width="85%" />
+</p>
+
+---
+
 ## 🏆 GitHub Trophies
 
 <p align="center">
