@@ -23,7 +23,7 @@ line1 = " ".join(words[:9])
 line2 = " ".join(words[9:19])
 
 os.makedirs("assets", exist_ok=True)
-svg = f'''<svg width="800" height="130" viewBox="0 0 800 130" fill="none" xmlns="http://w3.org">
+svg = f'''<svg width="800" height="130" viewBox="0 0 800 130" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     @keyframes float {{
       0%, 100% {{ transform: translateY(0px); }}
