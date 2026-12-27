@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Afia Mubassira Banner" width="100%"/>
+  <img src="banner.jpg" alt="Afia Mubassira Banner" width="100%"/>
 </p>
 
 <p align="center">
