@@ -1,0 +1,26 @@
+name: AI Dev Pulse
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/ai_pulse.py'
+
+jobs:
+  update-pulse:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate AI Dev Pulse
+        run: python3 scripts/ai_pulse.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add README.md
+          git commit -m "🤖 Update AI Dev Pulse" || exit 0
+          git push
