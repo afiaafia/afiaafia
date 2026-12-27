@@ -66,6 +66,14 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 ---
 
+## 🚀 Arcade Contribution Grid
+
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Galaga Contribution Grid" />
+</p>
+
+---
+
 ## 🔗 Connect with me
 
 <div>
