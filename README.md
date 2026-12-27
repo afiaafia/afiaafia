@@ -105,6 +105,14 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 ---
 
+## 💡 Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true&bg_color=13171f&title_color=D4A373&text_color=e6edf3&icon_color=D4A373" alt="Random Dev Quote" />
+</p>
+
+---
+
 ## 🔗 Connect with me
 
 <div>
