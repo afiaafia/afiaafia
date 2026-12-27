@@ -69,7 +69,7 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ## 🚀 Arcade Contribution Grid
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="Galaga Contribution Grid" />
+  <img src="https://raw.githubusercontent.com/afiaafia/afiaafia/output/pacman-contribution-graph-dark.svg" alt="Galaga Contribution Grid" />
 </p>
 
 ---
