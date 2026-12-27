@@ -21,6 +21,10 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 - 🌱 **Currently Exploring:** Backend Architecture, REST APIs & AI Engineering
 - 💡 **Focus:** Modern Frontend with Next.js & TypeScript
 
+<!-- AI-PULSE-START -->
+> 🤖 **AI Dev Pulse:** 🚀 Actively building full-stack web experiences with Next.js, TypeScript & Node.js while exploring AI Engineering.
+<!-- AI-PULSE-END -->
+
 ---
 
 ## ⚙️ Tech Stack
