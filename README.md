@@ -23,7 +23,7 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 <!-- AI-PULSE-START -->
 <p align="center">
-  <img src="./assets/ai-bot.svg" alt="Afia AI Companion" width="100%" />
+  <img src="./assets/ai-bot.svg?v=2" alt="Afia AI Companion" width="100%" />
 </p>
 <!-- AI-PULSE-END -->
 
