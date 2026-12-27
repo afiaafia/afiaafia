@@ -21,6 +21,12 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 - 🌱 **Currently Exploring:** Backend Architecture, REST APIs & AI Engineering
 - 💡 **Focus:** Modern Frontend with Next.js & TypeScript
 
+<p align="left">
+  <a href="https://afia-portfolio-drab.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f242c?style=for-the-badge&logo=vercel&logoColor=D4A373" /></a>
+  <a href="https://linkedin.com/in/afia-afia"><img src="https://img.shields.io/badge/LinkedIn-1f242c?style=for-the-badge&logo=linkedin&logoColor=D4A373" /></a>
+  <a href="mailto:afiastudent461@gmail.com"><img src="https://img.shields.io/badge/Email-1f242c?style=for-the-badge&logo=gmail&logoColor=D4A373" /></a>
+</p>
+
 <!-- AI-PULSE-START -->
 <p align="center">
   <img src="./assets/neural-pulse.svg" alt="AI Neural Pulse" width="100%" />
@@ -31,25 +37,28 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 ## ⚙️ Tech Stack
 
-### 🖥️ Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,python" />
-</p>
-
-### ⚛️ Frameworks & Libraries
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,nextjs" />
-</p>
-
-### 🗄️ Backend & Database
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-</p>
-
-### ⚡ Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🖥️ Languages</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,python" />
+    </td>
+    <td width="50%" valign="top">
+      <b>⚛️ Frameworks & Libraries</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,redux,tailwind,nextjs" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🗄️ Backend & Database</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+    </td>
+    <td width="50%" valign="top">
+      <b>⚡ Tools & Platforms</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -57,9 +66,9 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 | Project | Description | Key Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **CareSync** | Executive healthcare & specialist booking platform with live consultation slots. | `Telehealth` • `AI Health Assistant` • `SSLCommerz` | [Live Demo](https://caresync-client.vercel.app/) • [Code](https://github.com) |
-| **WedPlan** | All-in-one wedding planning & vendor booking platform with multi-role dashboards. | `Vendor Directory` • `Booking Flow` • `Role-Based UI` | [Live Demo](https://wedplan-client-ten.vercel.app/) • [Code](https://github.com) |
-| **BookNook** | Modern digital reading room and library system to discover, borrow, and track books. | `Book Catalog` • `Borrow Tracker` • `Clean UI` | [Live Demo](https://booknook-client-liard.vercel.app/) • [Code](https://github.com) |
+| **CareSync** | Executive healthcare & specialist booking platform with live consultation slots. | `Telehealth` • `AI Health Assistant` • `SSLCommerz` | [![Live](https://img.shields.io/badge/Live_Demo-1f242c?style=flat-square&logo=vercel&logoColor=D4A373)](https://caresync-client.vercel.app/) • [![Code](https://img.shields.io/badge/Code-1f242c?style=flat-square&logo=github&logoColor=white)](https://github.com) |
+| **WedPlan** | All-in-one wedding planning & vendor booking platform with multi-role dashboards. | `Vendor Directory` • `Booking Flow` • `Role-Based UI` | [![Live](https://img.shields.io/badge/Live_Demo-1f242c?style=flat-square&logo=vercel&logoColor=D4A373)](https://wedplan-client-ten.vercel.app/) • [![Code](https://img.shields.io/badge/Code-1f242c?style=flat-square&logo=github&logoColor=white)](https://github.com) |
+| **BookNook** | Modern digital reading room and library system to discover, borrow, and track books. | `Book Catalog` • `Borrow Tracker` • `Clean UI` | [![Live](https://img.shields.io/badge/Live_Demo-1f242c?style=flat-square&logo=vercel&logoColor=D4A373)](https://booknook-client-liard.vercel.app/) • [![Code](https://img.shields.io/badge/Code-1f242c?style=flat-square&logo=github&logoColor=white)](https://github.com) |
 
 ---
 
@@ -120,7 +129,7 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=34&fontColor=ffffff&fontAlignY=55&color=0:6A4C93,100:C08A5D&animation=fadeIn" 
+  src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=34&fontColor=ffffff&fontAlignY=55&color=0:1f242c,100:D4A373&animation=fadeIn" 
   width="100%" 
   alt="Thanks for Visiting" 
 /> 

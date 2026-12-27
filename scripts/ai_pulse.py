@@ -83,6 +83,6 @@ svg = f'''<svg width="800" height="92" viewBox="0 0 800 92" fill="none" xmlns="{
   <text x="90" y="74" fill="#9ea7b3" font-family="Segoe UI, Inter, Ubuntu, sans-serif" font-size="13.5" font-weight="400">{line2}</text>
 </svg>'''
 
-with open("assets/ai-bot.svg", "w") as f:
+with open("assets/neural-pulse.svg", "w") as f:
     f.write(svg)
 print("Sleek Minimal Neural Pulse UI generated!")
