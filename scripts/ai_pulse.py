@@ -86,3 +86,17 @@ svg = f'''<svg width="800" height="92" viewBox="0 0 800 92" fill="none" xmlns="{
 with open("assets/neural-pulse.svg", "w") as f:
     f.write(svg)
 print("Sleek Minimal Neural Pulse UI generated!")
+
+q_prompt = "Give 1 short, inspiring programming or AI engineering quote with author name (max 18 words). No quotes around it."
+q_url = "https://text.pollinations" + f".ai/{urllib.parse.quote(q_prompt)}"
+try:
+    q_msg = urllib.request.urlopen(urllib.request.Request(q_url, headers={"User-Agent": "Mozilla/5.0"}), timeout=15).read().decode().strip().replace("<", "").replace(">", "")
+except Exception:
+    q_msg = "First, solve the problem. Then, write the code. — John Johnson"
+
+with open("README.md", "r") as f:
+    rd = f.read()
+
+rd = re.sub(r"## 💡 Random Dev Quote.*?---", f"## 💡 Dev Quote of the Hour\n\n> *\"{q_msg}\"*\n\n---", rd, flags=re.DOTALL)
+with open("README.md", "w") as f:
+    f.write(rd)
