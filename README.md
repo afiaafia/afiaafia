@@ -1,26 +1,25 @@
 <p align="center">
-  <img src="banner.png" alt="Afia Mubassira Banner" width="900"/>
+  <img src="banner.png" alt="Afia Mubassira Banner" width="100%"/>
 </p>
-
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com/">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Learning+to+build%2C+building+to+understand.;Growing+through+every+project%2C+bug%2C+and+breakthrough.;Exploring+Full+Stack+Development+one+layer+at+a+time.;Working+Toward+AI%2FML+%26+AI+Engineering"
-      alt="Typing animation"
-    />
-  </a>
+ <a href="https://readme-typing-svg.demolab.com/">
+ <img
+ src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Learning+to+build%2C+building+to+understand.;Growing+through+every+project%2C+bug%2C+and+breakthrough.;Exploring+Full+Stack+Development+one+layer+at+a+time.;Working+Toward+AI%2FML+%26+AI+Engineering"
+ alt="Typing animation"
+ />
+ </a>
 </p>
+
 
 ## Hi, I'm Afia Mubassira 👋
 
-🇧🇩 CSE Student • Learning Web Development
+🇧🇩 **CSE Student** • **Full-Stack Web Developer**
 
-I learn by building, experimenting, and turning ideas
-into clean and functional web experiences.
+I learn by building, experimenting, and turning ideas into clean, responsive, and functional web applications.
 
-**Tech:** HTML • CSS • JavaScript • TypeScript • React • Next.js
-**Exploring:** Backend • APIs • Full-Stack Development
+- 🌱 **Currently Exploring:** Backend Architecture, REST APIs & AI Engineering
+- 💡 **Focus:** Modern Frontend with Next.js & TypeScript
 
 ---
 
@@ -48,11 +47,13 @@ into clean and functional web experiences.
 
 ---
 
-## 📂 Projects
+## 📂 Featured Projects
 
-- [B14-A6-Fit-Log](https://github.com/afiaafia/b14-a6-fit-log)
-- [Dev Stack Builder V2](https://github.com/afiaafia/dev-stack-builder-v2)
-- [restaurant-menu-a](https://github.com/afiaafia/restaurant-menu-a)
+| Project | Description | Key Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **CareSync** | Executive healthcare & specialist booking platform with live consultation slots. | `Telehealth` • `AI Health Assistant` • `SSLCommerz` | [Live Demo](https://caresync-client.vercel.app/) • [Code](https://github.com) |
+| **WedPlan** | All-in-one wedding planning & vendor booking platform with multi-role dashboards. | `Vendor Directory` • `Booking Flow` • `Role-Based UI` | [Live Demo](https://wedplan-client-ten.vercel.app/) • [Code](https://github.com) |
+| **BookNook** | Modern digital reading room and library system to discover, borrow, and track books. | `Book Catalog` • `Borrow Tracker` • `Clean UI` | [Live Demo](https://booknook-client-liard.vercel.app/) • [Code](https://github.com) |
 
 ---
 
