@@ -73,14 +73,6 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ---
 
 ---
-## ⏱️ Weekly Coding Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=afiaafia&theme=tokyonight&hide_border=true&bg_color=13171f&title_color=D4A373&text_color=e6edf3&layout=compact" alt="WakaTime Stats" />
-</p>
-
----
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
