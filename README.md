@@ -107,7 +107,9 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 
 ## 💡 Dev Quote of the Hour
 
-> *""Code should be written for people to read, and only incidentally for machines to execute." – Harold Abelson"*
+<p align="center">
+  <img src="./assets/dev-quote.svg" alt="Dev Quote" width="100%" />
+</p>
 
 ---
 
