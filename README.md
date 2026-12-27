@@ -22,7 +22,7 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 - 💡 **Focus:** Modern Frontend with Next.js & TypeScript
 
 <!-- AI-PULSE-START -->
-> 🤖 **AI Dev Pulse:** 🚀 Actively building full-stack web experiences with Next.js, TypeScript & Node.js while exploring AI Engineering.
+> 🤖 **AI Dev Pulse:** Seamlessly shifting between CareSync client and server, she's refining a robust full-stack web experience with React, Next.js, and TypeScript. Currently diving deep into AI Engineering to enhance intelligent healthcare solutions. ⚙️🧠
 <!-- AI-PULSE-END -->
 
 ---
