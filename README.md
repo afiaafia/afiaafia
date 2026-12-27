@@ -76,7 +76,7 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ## ⏱️ Weekly Coding Activity
 
 <p align="center">
-  <img src="https://wakatime.com/share/@696fbaf9-f13d-4508-936e-3e54cb5924e2/20273859-5375-4f0f-8b3d-66650d79bd6e.svg" alt="WakaTime Languages" width="85%" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=afiaafia&theme=tokyonight&hide_border=true&bg_color=13171f&title_color=D4A373&text_color=e6edf3&layout=compact" alt="WakaTime Stats" />
 </p>
 
 ---
