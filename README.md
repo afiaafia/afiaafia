@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
- <a href="assets/typing-glow.svg">
+ <a href="https://https://githubusercontent.com/afiaafia/afiaafia/main/assets/typing-glow.svg">
  <img
- src="assets/typing-glow.svg"
+ src="https://https://githubusercontent.com/afiaafia/afiaafia/main/assets/typing-glow.svg"
  alt="Typing animation"
  />
  </a>
