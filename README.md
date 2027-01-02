@@ -73,6 +73,13 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ---
 
 ---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://https://demolab.com/?user=afiaafia&theme=tokyonight&hide_border=true" alt="Afia GitHub Streak" />
+</p>
+
 ## 🏆 GitHub Trophies
 
 <p align="center">
