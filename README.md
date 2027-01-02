@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
- <a href="https://https://githubusercontent.com/afiaafia/afiaafia/main/assets/typing-glow.svg">
+ <a href="assets/typing-glow.svg">
  <img
- src="https://https://githubusercontent.com/afiaafia/afiaafia/main/assets/typing-glow.svg"
- <a href="https://readme-typing-svg.demolab.com/">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=CSE+Student+%F0%9F%92%BB;Frontend+Developer+%F0%9F%9A%80;Full-Stack+Web+Development+Learner+%F0%9F%93%9A;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%E2%9C%A8)](https://git.io/typing-svg)
+ src="assets/typing-glow.svg"
+ alt="Typing animation"
+ />
  </a>
 </p>
 
@@ -144,6 +144,7 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
   src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=34&fontColor=ffffff&fontAlignY=55&color=0:1f242c,100:D4A373&animation=fadeIn" 
   width="100%" 
   alt="Thanks for Visiting" 
+/> 
  
 <p> 
   Thanks for being here — hope you found something worth exploring. 💫  
