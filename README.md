@@ -3,9 +3,7 @@
 </p>
 
 <p align="center">
- <a href="https://github-readme-streak-stats.herokuapp.com/?user=afiaafia&theme=tokyonight&hide_border=true">
  <img
- src="https://github-readme-streak-stats.herokuapp.com/?user=afiaafia&theme=tokyonight&hide_border=true"
  alt="Typing animation"
  />
  </a>
@@ -73,7 +71,6 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
 ---
 
 ---
-
 ## 🔥 GitHub Streak
 
 <p align="center">
