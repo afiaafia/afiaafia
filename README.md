@@ -80,6 +80,13 @@ I learn by building, experimenting, and turning ideas into clean, responsive, an
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=afiaafia&theme=tokyonight&hide_border=true" alt="Afia GitHub Streak" />
 </p>
 
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=afiaafia&theme=tokyonight&hide_border=true" alt="Afia GitHub Streak" />
+</p>
+
 ## 🏆 GitHub Trophies
 
 <p align="center">
