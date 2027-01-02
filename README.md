@@ -5,7 +5,7 @@
 <p align="center">
  <a href="https://readme-typing-svg.demolab.com/">
  <img
- src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=D4A373&center=true&vCenter=true&width=800&lines=Learning+to+build%2C+building+to+understand.;Growing+through+every+project%2C+bug%2C+and+breakthrough.;Exploring+Full+Stack+Development+one+layer+at+a+time.;Working+Toward+AI%2FML+%26+AI+Engineering"
+ src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&weight=600&letterSpacing=1px&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Learning+to+build%2C+building+to+understand.;Growing+through+every+project%2C+bug%2C+and+breakthrough.;Exploring+Full+Stack+Development+one+layer+at+a+time.;Working+Toward+AI%2FML+%26+AI+Engineering"
  alt="Typing animation"
  />
  </a>
