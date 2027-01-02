@@ -6,7 +6,7 @@
  <a href="https://https://githubusercontent.com/afiaafia/afiaafia/main/assets/typing-glow.svg">
  <img
  src="https://https://githubusercontent.com/afiaafia/afiaafia/main/assets/typing-glow.svg"
- alt="Typing animation"
+ <a href="https://readme-typing-svg.demolab.com/">
  />
  </a>
 </p>
